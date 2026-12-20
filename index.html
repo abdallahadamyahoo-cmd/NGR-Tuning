@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBR GARAGE | Car Service & Tuning Center</title>
+    <!-- Google Fonts: Rajdhani & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <h2>NBR <span>GARAGE</span></h2>
+                <small>CAR SERVICE TUNING CENTER</small>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="active">Home</a>
+                <a href="#services">Services</a>
+                <a href="#tuning">Performance Tuning</a>
+                <a href="#workshop">Our Workshop</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="tel:+201010376699" class="phone-link"><i class="fa-solid fa-phone"></i> Call: +20 101 037 6699</a>
+                <button class="btn btn-primary open-modal-btn">BOOK AN APPOINTMENT</button>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="badge">PREMIUM AUTOMOTIVE CARE IN EGYPT</div>
+                <h1 class="brand-title">NBR GARAGE</h1>
+                <p class="brand-sub">CAR SERVICE & TUNING CENTER</p>
+                <h2 class="hero-headline">NEXT-LEVEL PERFORMANCE &<br>PRECISION TUNING</h2>
+                <p class="hero-desc">
+                    Comprehensive diagnostic testing, custom ECU remapping, performance upgrades, and certified maintenance for your vehicle.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary open-modal-btn"><i class="fa-regular fa-calendar-check"></i> BOOK APPOINTMENT</button>
+                    <a href="#services" class="btn btn-outline">EXPLORE SERVICES</a>
+                </div>
+                <div class="hero-features">
+                    <span><i class="fa-solid fa-microchip"></i> ECU Remapping</span>
+                    <span><i class="fa-solid fa-gauge-high"></i> Engine Tuning</span>
+                    <span><i class="fa-solid fa-wind"></i> Performance Exhausts</span>
+                    <span><i class="fa-solid fa-laptop-medical"></i> Expert Diagnostics</span>
+                    <span><i class="fa-solid fa-wrench"></i> Suspension & Brakes</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="cards-grid">
+                <div class="service-card" id="tuning">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-gauge-high"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>PERFORMANCE TUNING</h3>
+                        <p>ECU remapping, dyno testing, exhaust tuning, and custom stage upgrades built for maximum power.</p>
+                    </div>
+                </div>
+
+                <div class="service-card" id="workshop">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>EXPERT CAR SERVICE</h3>
+                        <p>Certified scheduled maintenance, mechanical & electrical repairs using genuine OEM parts.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-wave-square"></i>
+                    </div>
+                    <div class="card-info">
+                        <h3>DIAGNOSTICS & CODING</h3>
+                        <p>Advanced OBD testing, computer coding, hidden features activation, and precision calibration.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Strip -->
+    <section class="brands-strip">
+        <div class="container brands-content">
+            <span class="brands-title">SPECIALIZED IN PERFORMANCE & TUNING</span>
+            <div class="brands-logos">
+                <span><i class="fa-solid fa-car-side"></i> BMW</span>
+                <span><i class="fa-solid fa-star"></i> SUBARU</span>
+                <span><i class="fa-solid fa-shield-halved"></i> FORD</span>
+                <span><i class="fa-solid fa-rings-wedding"></i> AUDI</span>
+                <span><i class="fa-solid fa-bolt"></i> VOLKSWAGEN</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>NBR <span>GARAGE</span></h3>
+                <p>Where passion meets precision engineering. Visit us for your next service or tuning upgrade.</p>
+            </div>
+            <div class="footer-links">
+                <p><i class="fa-solid fa-phone"></i> 0101 037 6699</p>
+                <p><i class="fa-solid fa-location-dot"></i> Cairo, Egypt</p>
+                <p><i class="fa-regular fa-clock"></i> Sat - Thu: 10:00 AM - 8:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NBR GARAGE. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2>Book Your <span>Service</span></h2>
+            <p>Fill in your details and we'll confirm your slot shortly.</p>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="e.g. Ahmed Hassan" required>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="010XXXXXXXX" required>
+                </div>
+                <div class="form-group">
+                    <label>Car Make & Model</label>
+                    <input type="text" placeholder="e.g. BMW F30 320i / Subaru WRX" required>
+                </div>
+                <div class="form-group">
+                    <label>Service Type</label>
+                    <select required>
+                        <option value="">Select a Service</option>
+                        <option value="tuning">Performance Tuning / ECU Remap</option>
+                        <option value="maintenance">Periodic Maintenance</option>
+                        <option value="diagnostics">Computer Diagnostics & Coding</option>
+                        <option value="other">Mechanical / Electrical Repair</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary full-width">CONFIRM BOOKING</button>
+            </form>
+            <div id="formMessage" class="form-message"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
