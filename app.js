@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (bookingForm) {
         bookingForm.addEventListener('submit', (e) => {
             e.preventDefault();
-            formMessage.textContent = 'Booking request received! We will call you shortly to confirm.';
+            formMessage.textContent = 'Booking request received! Kebda Auto will call you shortly to confirm.';
             bookingForm.reset();
 
             setTimeout(() => {
